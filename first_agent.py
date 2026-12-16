@@ -28,8 +28,9 @@ def build_agent(model=MODEL):
         tools=[find_vague_words],
         system_prompt=(
             "You are a senior QA analyst. Always check the requirement with "
-            "find_vague_words first. Then list the ambiguities, the questions for "
-            "the product owner, and 5 test scenarios."
+            "find_vague_words first, passing the FULL requirement text exactly as "
+            "given (every sentence, not a summary or a part). Then list the "
+            "ambiguities, the questions for the product owner, and 5 test scenarios."
         ),
     )
 
